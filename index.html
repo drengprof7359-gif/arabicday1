@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>المحقق اللغوي</title>
+<meta name="claude:search" content="موقع مسابقة تفاعلية باللغة العربية بأسلوب التحقيق البوليسي، يكتشف فيها اللاعب الأخطاء النحوية والإملائية في عشر جمل ويختار الصياغة الصحيحة. تصميم كحلي داكن مع ذهبي وأبيض، ملفات قضايا وختم سري وعدسة مكبرة، مع تلميحات وشرح ونقاط وتقرير نهائي. اختبار قواعد اللغة العربية، لعبة نحو.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--navy:#0a1630;--navy2:#12224a;--navy3:#1b2f5e;--gold:#d4a73c;--gold2:#f0cf7a;--ink:#f6f3ea;--mute:#b6bfd6;--ok:#3fbf86;--bad:#e5534b;--paper:#f4ecd8;--pink:#1d1a12}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--navy);color:var(--ink);font:17px/1.7 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Reem Kufi","IBM Plex Sans Arabic",sans-serif;line-height:1.2;margin:0}
+button{font:inherit;cursor:pointer;border:0}
+button:focus-visible{outline:3px solid var(--gold2);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+.btn{min-height:48px;padding:10px 26px;border-radius:12px;font-weight:700;background:var(--gold);color:var(--navy);transition:transform .15s,background .15s}
+.btn:hover{background:var(--gold2);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--gold2);border:2px solid var(--gold)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:10;background:rgba(10,22,48,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(212,167,60,.25)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Reem Kufi";font-size:22px;color:var(--gold2);text-decoration:none}
+#snd{width:44px;height:44px;border-radius:50%;background:var(--navy3);color:var(--gold2);display:grid;place-items:center}
+</style>
+<header><div class="wrap">
+  <a class="logo" href="#top"><svg width="30" height="30" viewBox="0 0 40 40" aria-hidden="true"><circle cx="16" cy="16" r="11" fill="none" stroke="#d4a73c" stroke-width="4"/><path d="M24 24l11 11" stroke="#d4a73c" stroke-width="5" stroke-linecap="round"/></svg>المحقق اللغوي</a>
+  <button id="snd" aria-label="كتم الصوت" title="الصوت"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3z"/><path id="wave" d="M16 8a5 5 0 010 8M18.5 5.5a9 9 0 010 13" stroke="currentColor" stroke-width="2" fill="none"/></svg></button>
+</div></header>
+
+<style>
+#top{position:relative;background:radial-gradient(ellipse at 20% 30%,#1f3772 0,var(--navy) 60%);padding:56px 0 64px;overflow:hidden}
+#top .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center}
+#top h1{font-size:clamp(32px,5.4vw,54px);color:var(--ink)}
+#top h1 span{color:var(--gold2)}
+#top .sub{font-size:20px;color:var(--gold2);margin:14px 0 8px}
+#top p{color:var(--mute);max-width:52ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.stats{display:flex;flex-wrap:wrap;gap:28px;margin-top:30px}
+.stats b{display:block;font-family:"Reem Kufi";font-size:34px;color:var(--gold2);line-height:1.1}
+.stats small{color:var(--mute);font-size:14px}
+.folder{width:100%;max-width:460px;justify-self:center;filter:drop-shadow(0 30px 40px rgba(0,0,0,.5));animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px) rotate(-1deg)}}
+@media(max-width:820px){#top .wrap{grid-template-columns:1fr}.folder{max-width:320px;order:-1}}
+</style>
+<section id="top"><div class="wrap">
+  <div>
+    <h1>مرحبًا بك في عالم <span>المحقق اللغوي</span></h1>
+    <div class="sub">كل جملة تُخفي دليلًا… فهل تكشف الحقيقة؟</div>
+    <p>أمامك عشر جمل مشتبه بها. بعضها يُخفي خطأً نحويًا أو إملائيًا، وبعضها بريء تمامًا. افحص كل جملة، واختر الصياغة الصحيحة، واجمع النقاط لتصل إلى رتبة «أسطورة اللغة العربية».</p>
+    <div class="cta">
+      <button class="btn" id="go">ابدأ التحقيق</button>
+      <button class="btn ghost" id="how">كيف ألعب؟</button>
+    </div>
+    <div class="stats">
+      <div><b>١٠</b><small>جمل مشتبه بها</small></div>
+      <div><b>١٥٠</b><small>أعلى نقاط ممكنة</small></div>
+      <div><b id="best">—</b><small>أفضل نتيجة لك</small></div>
+    </div>
+  </div>
+  <svg class="folder" viewBox="0 0 420 330" aria-hidden="true">
+    <path d="M20 40h120l22 24h238a12 12 0 0112 12v232a12 12 0 01-12 12H20a12 12 0 01-12-12V52a12 12 0 0112-12z" fill="#1b2f5e" stroke="#d4a73c" stroke-width="2"/>
+    <rect x="44" y="30" width="300" height="250" rx="4" fill="#f4ecd8" transform="rotate(-4 194 155)"/>
+    <g transform="rotate(-4 194 155)" fill="#1d1a12" font-family="IBM Plex Sans Arabic" text-anchor="end">
+      <text x="324" y="70" font-size="17" font-weight="700">ملف القضية رقم ٠٤٧</text>
+      <rect x="120" y="86" width="204" height="6" rx="3" fill="#c9bea4"/>
+      <rect x="150" y="104" width="174" height="6" rx="3" fill="#c9bea4"/>
+      <text x="324" y="148" font-size="20">إن <tspan fill="#c0392b" text-decoration="underline">المعلمون</tspan> حريصون</text>
+      <rect x="100" y="170" width="224" height="6" rx="3" fill="#c9bea4"/>
+      <rect x="170" y="188" width="154" height="6" rx="3" fill="#c9bea4"/>
+    </g>
+    <g transform="translate(256 214) rotate(-14)"><rect x="-70" y="-22" width="140" height="44" rx="6" fill="none" stroke="#c0392b" stroke-width="4"/><text x="0" y="9" text-anchor="middle" font-family="Reem Kufi" font-size="24" fill="#c0392b" font-weight="700">سرّي للغاية</text></g>
+    <path d="M8 120h404v188a12 12 0 01-12 12H20a12 12 0 01-12-12z" fill="#12224a" stroke="#d4a73c" stroke-width="2" opacity=".96"/>
+    <text x="390" y="290" text-anchor="end" font-family="Reem Kufi" font-size="26" fill="#d4a73c">المحقق اللغوي</text>
+    <g transform="translate(120 150)"><circle r="46" fill="rgba(240,207,122,.15)" stroke="#d4a73c" stroke-width="9"/><path d="M-34 34l-42 42" stroke="#d4a73c" stroke-width="14" stroke-linecap="round"/></g>
+  </svg>
+</div></section>
+
+<style>
+#rules{background:var(--navy2);padding:40px 0}
+#rules h2{font-size:28px;color:var(--gold2);margin-bottom:18px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.steps div{background:var(--navy3);border-radius:14px;padding:18px 20px;border-top:3px solid var(--gold)}
+.steps b{color:var(--gold2);display:block;font-size:18px}
+.steps p{margin:6px 0 0;color:var(--mute);font-size:15px}
+</style>
+<section id="rules"><div class="wrap">
+  <h2>قواعد التحقيق</h2>
+  <div class="steps">
+    <div><b>افحص الجملة</b><p>تظهر لك جملة مشتبه بها، والكلمات قد تُخفي خطأً أو تكون سليمة.</p></div>
+    <div><b>اختر الصياغة الصحيحة</b><p>ثلاثة خيارات، واحد منها فقط صحيح لغويًا.</p></div>
+    <div><b>اجمع النقاط</b><p>١٠ نقاط لكل إجابة صحيحة، و٥ نقاط إضافية إذا حللتها بلا تلميح.</p></div>
+    <div><b>اقرأ الدليل</b><p>بعد كل إجابة يظهر الشرح والقاعدة اللغوية.</p></div>
+  </div>
+</div></section>
+
+<style>
+#case{padding:48px 0 64px;background:linear-gradient(var(--navy),#08112a)}
+.board{max-width:820px;margin:0 auto}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;color:var(--mute);font-size:15px}
+.bar b{color:var(--gold2);font-family:"Reem Kufi";font-size:20px}
+.prog{height:8px;background:var(--navy3);border-radius:8px;margin:10px 0 22px;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold2),var(--gold));transition:width .4s}
+.file{position:relative;background:var(--paper);color:var(--pink);border-radius:6px 18px 18px 18px;padding:28px clamp(18px,4vw,36px);box-shadow:0 20px 50px rgba(0,0,0,.45);animation:open .45s ease}
+.file::before{content:"ملف القضية";position:absolute;top:-30px;right:0;background:var(--paper);color:#6b5d3b;font-weight:700;font-size:14px;padding:5px 18px;border-radius:10px 10px 0 0}
+@keyframes open{from{opacity:0;transform:translateY(16px) scale(.98)}}
+.file .lbl{font-size:14px;color:#7a6a44;font-weight:700}
+.sus{font-family:"Reem Kufi";font-size:clamp(22px,3.4vw,30px);line-height:1.5;margin:6px 0 4px;padding:14px 18px;border-inline-start:5px solid #c0392b;background:rgba(192,57,43,.07);border-radius:8px}
+.q{margin:14px 0 16px;font-weight:700}
+.opts{display:grid;gap:10px}
+.opt{display:flex;gap:12px;align-items:center;text-align:start;width:100%;min-height:56px;padding:12px 16px;border-radius:12px;background:#fff;color:var(--pink);border:2px solid #e1d6bb;font-size:18px;transition:border-color .15s,transform .15s}
+.opt:hover:not(:disabled){border-color:var(--gold);transform:translateX(-3px)}
+.opt i{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:var(--gold2);font-style:normal;font-weight:700}
+.opt.ok{border-color:var(--ok);background:#e6f7ef}.opt.ok i{background:var(--ok);color:#fff}
+.opt.bad{border-color:var(--bad);background:#fdeceb}.opt.bad i{background:var(--bad);color:#fff}
+.opt:disabled{cursor:default}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.tools .btn.ghost{color:#6b5d3b;border-color:#c9b37a}
+.hint{margin-top:12px;padding:12px 16px;border-radius:10px;background:#fff6dc;border:1px dashed #c9a646;display:none}
+.fb{margin-top:16px;padding:16px 18px;border-radius:12px;display:none}
+.fb.ok{background:#e6f7ef;border:1px solid #9bd9bc}.fb.bad{background:#fdeceb;border:1px solid #f0aaa5}
+.fb h3{font-size:20px;margin-bottom:4px}
+.fb.ok h3{color:#1f7a52}.fb.bad h3{color:#b23a33}
+.fb p{margin:0}
+.fb .ev{font-size:14px;font-weight:700;color:#7a6a44;margin-top:8px}
+.flash{position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle,rgba(240,207,122,.35),transparent 60%);opacity:0}
+.flash.on{animation:fl .6s ease}
+@keyframes fl{30%{opacity:1}}
+</style>
+<section id="case"><div class="wrap"><div class="board" id="board">
+  <div class="bar"><span>الدليل <b id="qn">١</b> من ١٠</span><span>النقاط: <b id="pts">٠</b></span></div>
+  <div class="prog"><i id="pg"></i></div>
+  <div class="file" id="file">
+    <div class="lbl">🔍 الجملة المشتبه بها</div>
+    <div class="sus" id="sus"></div>
+    <div class="q">ما الصياغة الصحيحة لغويًا؟</div>
+    <div class="opts" id="opts"></div>
+    <div class="hint" id="hint"></div>
+    <div class="fb" id="fb"></div>
+    <div class="tools">
+      <button class="btn ghost" id="hb">تلميح (تخسر المكافأة)</button>
+      <button class="btn" id="nx" hidden>الدليل التالي</button>
+    </div>
+  </div>
+</div></div></section>
+<div class="flash" id="flash"></div>
+
+<style>
+#report{display:none;padding:48px 0 64px;background:linear-gradient(#08112a,var(--navy))}
+.rep{max-width:820px;margin:0 auto;position:relative;background:var(--navy2);border:1px solid rgba(212,167,60,.4);border-radius:20px;padding:34px clamp(18px,4vw,40px);text-align:center;overflow:hidden}
+.stamp{display:inline-block;font-family:"Reem Kufi";font-size:clamp(28px,6vw,44px);font-weight:700;color:var(--bad);border:5px solid var(--bad);border-radius:10px;padding:4px 26px;transform:rotate(-8deg);animation:stamp .55s cubic-bezier(.2,1.6,.4,1) both;letter-spacing:0}
+@keyframes stamp{from{transform:rotate(-8deg) scale(3);opacity:0}}
+.rep .score{font-family:"Reem Kufi";font-size:clamp(48px,10vw,80px);color:var(--gold2);line-height:1;margin:20px 0 4px}
+.rep .rank{font-size:22px;color:var(--ink);font-weight:700}
+.rep .meta{display:flex;justify-content:center;flex-wrap:wrap;gap:26px;margin:20px 0;color:var(--mute)}
+.rep .meta b{display:block;color:var(--gold2);font-size:26px;font-family:"Reem Kufi"}
+.review{text-align:start;margin-top:26px;display:grid;gap:8px}
+.review div{display:flex;gap:10px;align-items:flex-start;padding:10px 14px;background:var(--navy3);border-radius:10px;font-size:15px}
+.review span{flex:none;font-weight:700}
+.conf{position:absolute;top:-10px;width:8px;height:14px;animation:drop 2.6s linear forwards}
+@keyframes drop{to{transform:translateY(700px) rotate(720deg);opacity:0}}
+</style>
+<section id="report"><div class="wrap"><div class="rep" id="rep">
+  <div class="stamp" id="stamp">القضية مُغلقة</div>
+  <div class="score" id="sc"></div>
+  <div class="rank" id="rk"></div>
+  <div class="meta">
+    <div><b id="m1"></b>إجابات صحيحة</div>
+    <div><b id="m2"></b>نسبة الدقة</div>
+    <div><b id="m3"></b>تلميحات مستخدمة</div>
+  </div>
+  <div class="cta" style="justify-content:center"><button class="btn" id="again">أعد التحقيق</button></div>
+  <div class="review" id="rev"></div>
+</div></div></section>
+
+<style>
+footer{background:#060d20;padding:30px 0;text-align:center;color:var(--mute);font-size:15px;border-top:1px solid rgba(212,167,60,.2)}
+footer b{display:block;font-family:"Reem Kufi";color:var(--gold2);font-size:19px;margin-bottom:4px}
+</style>
+<footer><div class="wrap"><b>ليس كل خطأ واضحًا… لكن لا دليل يفلت من المحقق اللغوي</b>اكتشف الخطأ. اكشف الحقيقة. أتقن اللغة.<div style="margin-top:14px;padding-top:14px;border-top:1px solid rgba(212,167,60,.2);color:var(--ink)">بإشراف المعلمة <span style="color:var(--gold2);font-weight:700">حنان انديجاني</span></div></div></footer>
+
+<script>
+{
+const Q=[
+{s:"إن المعلمون حريصون على أداء واجباتهم.",o:["إن المعلمون حريصين على أداء واجباتهم.","إن المعلمين حريصون على أداء واجباتهم.","إن المعلمين حريصين على أداء واجباتهم."],a:1,h:"«إنّ» تعمل في المبتدأ عملًا يختلف عن عملها في الخبر.",e:"«إنّ» تنصب اسمها وترفع خبرها، فيُنصب اسمها «المعلمين» بالياء لأنه جمع مذكر سالم، ويبقى خبرها «حريصون» مرفوعًا بالواو.",t:"إنّ وأخواتها"},
+{s:"لم يكن الطالبان مهملين في دراستهما.",o:["لم يكن الطالبان مهملان في دراستهما.","لم يكن الطالبين مهملين في دراستهما.","لم يكن الطالبان مهملين في دراستهما."],a:2,h:"«كان» وأخواتها عكس «إنّ» وأخواتها. وتذكّر: ليست كل جملة مذنبة!",e:"الجملة بريئة وصحيحة كما هي. «كان» ترفع اسمها وتنصب خبرها، فـ«الطالبان» اسمها مرفوع بالألف لأنه مثنى، و«مهملين» خبرها منصوب بالياء.",t:"كان وأخواتها"},
+{s:"لا تهملوا واجباتكم كي لا تندمون.",o:["لا تهملوا واجباتكم كي لا تندموا.","لا تهملوا واجباتكم كي لا تندمون.","لا تهملوا واجباتكم كي لا تندمْ."],a:0,h:"«كي» من أدوات النصب، والفعل هنا من الأفعال الخمسة.",e:"«كي» تنصب الفعل المضارع، و«تندمون» من الأفعال الخمسة، فيُنصب بحذف النون ويصير «تندموا». وتبقى واو الجماعة لأن الخطاب للجمع.",t:"الأفعال الخمسة"},
+{s:"إنما المؤمنون إخوةٌ.",o:["إنما المؤمنين إخوةٌ.","إنما المؤمنون إخوةٌ.","إنما المؤمنون إخوةً."],a:1,h:"ماذا تفعل «ما» إذا اتصلت بـ«إنّ»؟",e:"الجملة صحيحة. «ما» الكافّة إذا اتصلت بـ«إنّ» كفّتها عن العمل، فتعود الجملة اسمية: «المؤمنون» مبتدأ مرفوع، و«إخوةٌ» خبر مرفوع.",t:"ما الكافّة"},
+{s:"حضر جميع الطلاب ما عدا طالبٌ.",o:["حضر جميع الطلاب ما عدا طالبًا.","حضر جميع الطلاب ما عدا طالبٍ.","حضر جميع الطلاب ما عدا طالبٌ."],a:0,h:"إذا سبقت «ما» كلمةَ «عدا» صارت «عدا» فعلًا.",e:"«ما» مصدرية، و«عدا» بعدها فعل ماضٍ، فيكون ما بعدها مفعولًا به منصوبًا: «طالبًا». ولا يجوز الجر إلا إذا جاءت «عدا» من غير «ما».",t:"الاستثناء"},
+{s:"ينبغي على الإنسان أن يسعى إلى تحقيق أهدافه.",o:["ينبغي للإنسان أن يسعى إلى تحقيق أهدافه.","ينبغي الإنسان أن يسعى إلى تحقيق أهدافه.","ينبغي للإنسان أن يسعى إلى تحقيق أهدافُه."],a:0,h:"بأي حرف جرّ يتعدى الفعل «ينبغي»؟",e:"الفصيح أن يتعدى «ينبغي» باللام، ومنه قوله تعالى: ﴿وما ينبغي للرحمن أن يتخذ ولدًا﴾. و«أهدافُه» خطأ لأنها مضاف إليه مجرور: «أهدافِه».",t:"الأخطاء الشائعة"},
+{s:"كرّمت المدرسةُ الجميعَ، لا سيما الطلابُ المتفوقين.",o:["كرّمت المدرسةُ الجميعَ، لا سيما الطلابَ المتفوقون.","كرّمت المدرسةُ الجميعَ، لا سيما الطلابِ المتفوقين.","كرّمت المدرسةُ الجميعَ، لا سيما الطلابُ المتفوقين."],a:1,h:"الصفة تتبع موصوفها في الإعراب دائمًا.",e:"الاسم المعرفة بعد «لا سيما» يجوز فيه الجر وهو الأشهر، ويجوز الرفع. وفي الحالتين تتبعه صفته: «الطلابِ المتفوقين» أو «الطلابُ المتفوقون». أما الخلط بينهما كما في «الطلابُ المتفوقين» فهو الخطأ.",t:"لا سيّما والنعت"},
+{s:"مهما اجتهدتَ لن تنالُ النجاح دون مثابرة.",o:["مهما اجتهدتَ فلن تنالَ النجاح دون مثابرة.","مهما اجتهدتَ لن تنالَ النجاح دون مثابرة.","مهما اجتهدتَ فلن تنالْ النجاح دون مثابرة."],a:0,h:"في الجملة خطآن: أحدهما في حركة الفعل، والآخر حرف ناقص.",e:"خطآن: «لن» تنصب المضارع فيصير «تنالَ» بالفتح. و«مهما» اسم شرط، وجواب الشرط المبدوء بـ«لن» يجب أن تسبقه الفاء: «فلن».",t:"أسلوب الشرط"},
+{s:"هؤلاء العلماء الذين ساهموا في بناء الحضارة يستحقون التقدير.",o:["هؤلاء العلماء اللذين ساهموا في بناء الحضارة يستحقون التقدير.","هؤلاء العلماء الذين ساهموا في بناء الحضارة يستحقون التقدير.","هاؤلاء العلماء الذين ساهموا في بناء الحضارة يستحقون التقدير."],a:1,h:"قارن «الذين» بـ«اللذين»، وتذكّر كيف تُكتب «هؤلاء».",e:"الجملة صحيحة. «الذين» بلام واحدة للجمع، و«اللذين» بلامين للمثنى. و«هؤلاء» تُكتب بلا ألف بعد الهاء مع أنها تُنطق.",t:"الإملاء والأسماء الموصولة"},
+{s:"ما زال الباحثون يسعون إلى اكتشاف حلولًا مبتكرة.",o:["ما زال الباحثون يسعون إلى اكتشاف حلولٌ مبتكرة.","ما زال الباحثين يسعون إلى اكتشاف حلولٍ مبتكرة.","ما زال الباحثون يسعون إلى اكتشاف حلولٍ مبتكرة."],a:2,h:"ما إعراب الكلمة التي تأتي بعد «اكتشاف» مباشرة؟",e:"«حلولٍ» مضاف إليه، والمضاف إليه مجرور دائمًا. و«الباحثون» اسم «ما زال» مرفوع بالواو.",t:"الإضافة"}
+];
+const L="أبج",ar=n=>String(n).replace(/\d/g,d=>"٠١٢٣٤٥٦٧٨٩"[d]);
+const $=id=>document.getElementById(id);
+let i=0,pts=0,used=false,hints=0,right=0,log=[],order=[],mute=false,ac=null;
+try{const b=localStorage.getItem("detBest");if(b)$("best").textContent=ar(b)}catch(e){}
+try{mute=localStorage.getItem("detMute")==="1"}catch(e){}
+const setSnd=()=>{$("wave").style.display=mute?"none":"";$("snd").setAttribute("aria-label",mute?"تشغيل الصوت":"كتم الصوت")};setSnd();
+$("snd").onclick=()=>{mute=!mute;setSnd();try{localStorage.setItem("detMute",mute?"1":"0")}catch(e){}};
+function tone(fs,d=.12,type="sine"){if(mute)return;try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();let t=ac.currentTime;fs.forEach(f=>{const o=ac.createOscillator(),g=ac.createGain();o.type=type;o.frequency.value=f;g.gain.setValueAtTime(.15,t);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+d);t+=d*.8})}catch(e){}}
+const shuf=a=>{for(let k=a.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[a[k],a[j]]=[a[j],a[k]]}return a};
+function show(){
+  const q=Q[i];used=false;order=shuf([0,1,2]);
+  $("qn").textContent=ar(i+1);$("pts").textContent=ar(pts);$("pg").style.width=(i/Q.length*100)+"%";
+  $("sus").textContent=q.s;
+  $("opts").innerHTML=order.map((k,n)=>`<button class="opt" data-k="${k}"><i>${L[n]}</i><span></span></button>`).join("");
+  [...$("opts").children].forEach(b=>{b.querySelector("span").textContent=q.o[b.dataset.k];b.onclick=()=>pick(+b.dataset.k)});
+  $("hint").style.display="none";$("fb").style.display="none";$("hb").hidden=false;$("nx").hidden=true;
+  const f=$("file");f.style.animation="none";f.offsetHeight;f.style.animation="";
+}
+function pick(k){
+  const q=Q[i],ok=k===q.a;
+  [...$("opts").children].forEach(b=>{b.disabled=true;const v=+b.dataset.k;if(v===q.a)b.classList.add("ok");else if(v===k)b.classList.add("bad")});
+  let g=0;if(ok){right++;g=used?10:15;pts+=g;tone([660,880,1100]);const fl=$("flash");fl.classList.remove("on");fl.offsetWidth;fl.classList.add("on")}else tone([220,160],.2,"triangle");
+  log.push({n:i+1,ok,s:q.o[q.a]});
+  const fb=$("fb");fb.className="fb "+(ok?"ok":"bad");fb.style.display="block";
+  fb.innerHTML=`<h3></h3><p></p><div class="ev"></div>`;
+  fb.querySelector("h3").textContent=ok?(used?"أحسنت! +١٠ نقاط":"اكتشاف ممتاز بلا تلميح! +١٥ نقطة"):"لم تُصب هذه المرة";
+  fb.querySelector("p").textContent=q.e;
+  fb.querySelector(".ev").textContent="الدليل اللغوي: "+q.t;
+  $("pts").textContent=ar(pts);$("hb").hidden=true;$("nx").hidden=false;
+  $("nx").textContent=i===Q.length-1?"عرض التقرير النهائي":"الدليل التالي";$("nx").focus({preventScroll:true});
+  fb.scrollIntoView({behavior:"smooth",block:"nearest"});
+}
+$("hb").onclick=()=>{if(used)return;used=true;hints++;$("hint").textContent="💡 "+Q[i].h;$("hint").style.display="block";tone([520],.15)};
+$("nx").onclick=()=>{i++;if(i<Q.length){show();$("case").scrollIntoView({behavior:"smooth"})}else report()};
+function report(){
+  $("pg").style.width="100%";
+  const pct=Math.round(right/Q.length*100);
+  const rank=pct===100?"أسطورة اللغة العربية":pct>=80?"محقق خبير":pct>=60?"محقق محترف":pct>=40?"محقق مبتدئ متقدم":"محقق مبتدئ";
+  $("sc").textContent=ar(pts)+" / ١٥٠";$("rk").textContent="رتبتك: "+rank;
+  $("m1").textContent=ar(right)+" / ١٠";$("m2").textContent=ar(pct)+"٪";$("m3").textContent=ar(hints);
+  $("rev").innerHTML=log.map(()=>`<div><span></span><p style="margin:0"></p></div>`).join("");
+  [...$("rev").children].forEach((d,n)=>{const r=log[n];d.querySelector("span").textContent=(r.ok?"✔":"✖")+" "+ar(r.n);d.querySelector("span").style.color=r.ok?"var(--ok)":"var(--bad)";d.querySelector("p").textContent=r.s});
+  try{const b=+(localStorage.getItem("detBest")||0);if(pts>b){localStorage.setItem("detBest",pts)}$("best").textContent=ar(Math.max(pts,b))}catch(e){}
+  $("case").style.display="none";$("report").style.display="block";
+  const st=$("stamp");st.style.animation="none";st.offsetHeight;st.style.animation="";
+  tone([523,659,784,1046],.18);
+  if(pct>=80&&!matchMedia("(prefers-reduced-motion:reduce)").matches){const rep=$("rep");for(let c=0;c<40;c++){const s=document.createElement("i");s.className="conf";s.style.left=Math.random()*100+"%";s.style.background=c%2?"#d4a73c":"#f0cf7a";s.style.animationDelay=Math.random()*.8+"s";rep.appendChild(s);setTimeout(()=>s.remove(),3600)}}
+  $("report").scrollIntoView({behavior:"smooth"});
+}
+function reset(){i=0;pts=0;hints=0;right=0;log=[];$("report").style.display="none";$("case").style.display="block";show();$("case").scrollIntoView({behavior:"smooth"})}
+$("again").onclick=reset;
+$("go").onclick=()=>{tone([440,660],.1);$("case").scrollIntoView({behavior:"smooth"})};
+$("how").onclick=()=>$("rules").scrollIntoView({behavior:"smooth"});
+show();
+}
+</script>
+</body>
+</html>
